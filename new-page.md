@@ -1,1 +1,1 @@
-create page
+create page, [[other page]]
